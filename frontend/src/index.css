@@ -1,0 +1,158 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1c1c1e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+}
+
+.layout {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.header h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e4e8;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create-form h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #50555c;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #ccd0d6;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.toolbar .search {
+  flex: 1 1 240px;
+}
+
+.admin-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.tickets {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tickets th,
+.tickets td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #edeef1;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.tickets .title {
+  font-weight: 600;
+}
+
+.tickets .description {
+  color: #6b7280;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.tickets button {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.pagination button {
+  background: #fff;
+  color: #1c1c1e;
+  border-color: #ccd0d6;
+}
+
+.state {
+  padding: 24px 8px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 13px;
+}

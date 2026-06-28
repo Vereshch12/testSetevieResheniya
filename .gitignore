@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Local env
+.env
+*.local
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Task spec
+tz.pdf
